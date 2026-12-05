@@ -9,7 +9,7 @@ La estructura sigue el diseño **Digital Bank landing page** de [Frontend Mentor
 ## Enlaces
 
 - Repositorio: _agrega aquí la URL de GitHub_
-- Sitio publicado: _agrega aquí la URL de Netlify_
+- Sitio publicado: [fancy-vacherin-c3839c.netlify.app](https://fancy-vacherin-c3839c.netlify.app)
 
 ## Secciones
 
@@ -92,4 +92,4 @@ Las fotos de producto son de las tiendas [Adore Beauty](https://www.adorebeauty.
 ## Autor
 
 - Nombre: _tu nombre_
-- GitHub: _tu usuario_
+- GitHub: [@jneiram](https://github.com/jneiram)
