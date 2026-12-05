@@ -91,5 +91,5 @@ Las fotos de producto son de las tiendas [Adore Beauty](https://www.adorebeauty.
 
 ## Autor
 
-- Nombre: _tu nombre_
+- Nombre: Julber Neira Marin
 - GitHub: [@jneiram](https://github.com/jneiram)
