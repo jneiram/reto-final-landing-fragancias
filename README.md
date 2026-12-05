@@ -8,7 +8,7 @@ La estructura sigue el diseño **Digital Bank landing page** de [Frontend Mentor
 
 ## Enlaces
 
-- Repositorio: _agrega aquí la URL de GitHub_
+- Repositorio: [github.com/jneiram/reto-final-landing-fragancias](https://github.com/jneiram/reto-final-landing-fragancias)
 - Sitio publicado: [fancy-vacherin-c3839c.netlify.app](https://fancy-vacherin-c3839c.netlify.app)
 
 ## Secciones
