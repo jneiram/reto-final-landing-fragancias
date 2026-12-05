@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="chzzsio_fragancias, perfumería de autor: fragancias con ingredientes naturales y larga duración. Descubre Creed Aventus, Club de Nuit Intense Man, Polo Blue y Givenchy Gentleman.">
+  <title>chzzsio_fragancias | Perfumería de autor</title>
+
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+
+  <!-- Fuentes: Playfair Display (títulos y nombre de la marca en cursiva) y Public Sans (textos) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Public+Sans:wght@300;400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Enlace para usuarios de teclado: salta directo al contenido -->
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- ======================= HEADER ======================= -->
+  <header class="header">
+    <div class="header__container wrapper">
+      <a class="logo" href="#inicio">
+        <span class="logo__name">chzzsio</span><span class="logo__mark">_</span><span class="logo__tag">fragancias</span>
+      </a>
+
+      <!--
+        popovertarget: abre y cierra el menú sin JavaScript (atributo nativo de HTML).
+        El navegador agrega solo aria-expanded="true/false" a este botón.
+      -->
+      <button class="header__toggle" type="button" popovertarget="menu" aria-label="Menú">
+        <svg class="header__icon-open" width="24" height="11" viewBox="0 0 24 11" aria-hidden="true">
+          <path d="M0 0h24v1H0zM0 5h24v1H0zM0 10h24v1H0z" fill="currentColor"/>
+        </svg>
+        <svg class="header__icon-close" width="18" height="19" viewBox="0 0 18 19" aria-hidden="true">
+          <path d="M.868.661l16.97 16.97-.706.708L.162 1.369z" fill="currentColor"/>
+          <path d="M.161 17.632L17.131.662l.708.706-16.97 16.97z" fill="currentColor"/>
+        </svg>
+      </button>
+
+      <nav class="nav" id="menu" popover aria-label="Principal">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#inicio">Inicio</a></li>
+          <li><a class="nav__link" href="#nosotros">Nosotros</a></li>
+          <li><a class="nav__link" href="#fragancias">Fragancias</a></li>
+          <li><a class="nav__link" href="#contacto">Contacto</a></li>
+          <li><a class="nav__link" href="#">Blog</a></li>
+        </ul>
+      </nav>
+
+      <a class="button header__cta" href="#fragancias">Comprar ahora</a>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- ======================= HERO ======================= -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero__content">
+        <h1 class="hero__title" id="hero-title">Fragancias que cuentan tu historia</h1>
+
+        <p class="hero__text">
+          Perfumes de autor creados con ingredientes naturales y notas que duran todo el día.
+          Encuentra el aroma que habla por ti, para cada momento y cada estación.
+        </p>
+
+        <a class="button" href="#fragancias">Descubre tu aroma</a>
+      </div>
+    </section>
+
+    <!-- ======================= BENEFICIOS ======================= -->
+    <section class="features" id="nosotros" aria-labelledby="features-title">
+      <div class="wrapper">
+        <div class="features__header">
+          <h2 class="section-title" id="features-title">¿Por qué elegir chzzsio_<wbr>fragancias?</h2>
+
+          <p class="features__intro">
+            Creamos cada fragancia en pequeños lotes, con esencias seleccionadas a mano.
+            Así logramos aromas únicos que se sienten tan bien como huelen.
+          </p>
+        </div>
+
+        <ul class="features__list">
+          <li class="feature">
+            <img class="feature__icon" src="images/icon-natural.svg" alt="" width="72" height="72">
+            <h3 class="feature__title">Ingredientes naturales</h3>
+            <p class="feature__text">
+              Usamos aceites esenciales y extractos botánicos de origen responsable,
+              sin parabenos ni colorantes artificiales.
+            </p>
+          </li>
+
+          <li class="feature">
+            <img class="feature__icon" src="images/icon-duracion.svg" alt="" width="72" height="72">
+            <h3 class="feature__title">Larga duración</h3>
+            <p class="feature__text">
+              Nuestras concentraciones Eau de Parfum mantienen su aroma hasta 10 horas,
+              desde la mañana hasta la noche.
+            </p>
+          </li>
+
+          <li class="feature">
+            <img class="feature__icon" src="images/icon-envio.svg" alt="" width="72" height="72">
+            <h3 class="feature__title">Envío gratis</h3>
+            <p class="feature__text">
+              Recibe tu pedido en casa sin costo adicional en compras desde S/ 200,
+              empacado con cuidado y listo para regalar.
+            </p>
+          </li>
+
+          <li class="feature">
+            <img class="feature__icon" src="images/icon-muestras.svg" alt="" width="72" height="72">
+            <h3 class="feature__title">Kit de muestras</h3>
+            <p class="feature__text">
+              ¿No sabes cuál elegir? Pide nuestro kit con 4 miniaturas y descubre
+              tu favorita antes de comprar el frasco completo.
+            </p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ======================= PRODUCTOS ======================= -->
+    <section class="products" id="fragancias" aria-labelledby="products-title">
+      <div class="wrapper">
+        <h2 class="section-title" id="products-title">Fragancias destacadas</h2>
+
+        <ul class="products__list">
+          <li>
+            <article class="card">
+              <img class="card__image" src="images/product-creed-aventus.jpg" alt="Frasco de Creed Aventus Eau de Parfum: vidrio transparente con tapa negra y etiqueta de un jinete a caballo" width="510" height="400">
+              <div class="card__body">
+                <p class="card__meta">Creed · EDP · 100 ml</p>
+                <h3 class="card__title"><a class="card__link" href="#">Aventus</a></h3>
+                <p class="card__text">
+                  Piña, bergamota y grosella negra sobre abedul ahumado,
+                  musgo de roble y almizcle. El chipre frutal que se volvió un ícono.
+                </p>
+                <p class="card__price"><span class="visually-hidden">Precio:</span> S/ 1,850.00</p>
+              </div>
+            </article>
+          </li>
+
+          <li>
+            <article class="card">
+              <img class="card__image" src="images/product-club-de-nuit-intense.jpg" alt="Frasco negro de Club de Nuit Intense Man de Armaf con medallón plateado, junto a su caja negra" width="510" height="400">
+              <div class="card__body">
+                <p class="card__meta">Armaf · EDT · 105 ml</p>
+                <h3 class="card__title"><a class="card__link" href="#">Club de Nuit Intense Man</a></h3>
+                <p class="card__text">
+                  Limón, piña y grosella negra con un corazón de abedul y rosa,
+                  y un fondo de almizcle, ámbar gris y vainilla. Frutal y ahumado.
+                </p>
+                <p class="card__price"><span class="visually-hidden">Precio:</span> S/ 169.00</p>
+              </div>
+            </article>
+          </li>
+
+          <li>
+            <article class="card">
+              <img class="card__image" src="images/product-polo-blue.jpg" alt="Frasco azul de Polo Blue de Ralph Lauren con el logo del jugador de polo y tapa plateada" width="510" height="400">
+              <div class="card__body">
+                <p class="card__meta">Ralph Lauren · EDT · 125 ml</p>
+                <h3 class="card__title"><a class="card__link" href="#">Polo Blue</a></h3>
+                <p class="card__text">
+                  Melón, pepino y bergamota con salvia y albahaca, sobre un fondo
+                  de gamuza y almizcle. Fresca y acuática para el día a día.
+                </p>
+                <p class="card__price"><span class="visually-hidden">Precio:</span> S/ 469.00</p>
+              </div>
+            </article>
+          </li>
+
+          <li>
+            <article class="card">
+              <img class="card__image" src="images/product-givenchy-gentleman.jpg" alt="Frasco negro de Gentleman Eau de Parfum de Givenchy con tapa negra y letras blancas" width="510" height="400">
+              <div class="card__body">
+                <p class="card__meta">Givenchy · EDP · 100 ml</p>
+                <h3 class="card__title"><a class="card__link" href="#">Gentleman</a></h3>
+                <p class="card__text">
+                  Pimienta y lavanda que abren paso a un corazón de iris, con un
+                  fondo de pachulí y vainilla negra. Elegante y cálida.
+                </p>
+                <p class="card__price"><span class="visually-hidden">Precio:</span> S/ 529.00</p>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================= FOOTER ======================= -->
+  <footer class="footer" id="contacto">
+    <div class="footer__container wrapper">
+      <a class="logo logo--light" href="#inicio">
+        <span class="logo__name">chzzsio</span><span class="logo__mark">_</span><span class="logo__tag">fragancias</span>
+      </a>
+
+      <nav class="footer__nav" aria-label="Enlaces de información">
+        <ul class="footer__list">
+          <li><a class="footer__link" href="#nosotros">Nosotros</a></li>
+          <li><a class="footer__link" href="#contacto">Contacto</a></li>
+          <li><a class="footer__link" href="#">Política de privacidad</a></li>
+        </ul>
+      </nav>
+
+      <a class="button" href="#fragancias">Comprar ahora</a>
+    </div>
+  </footer>
+</body>
+</html>
